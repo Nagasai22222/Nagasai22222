@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:0B3B5A,100:0EA5E9&height=190&section=header&text=Naga%20Sai%20Srinivas%20Mudunuri&fontSize=34&fontColor=E2E8F0&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20%26%20Applied%20AI&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Naga Sai Srinivas Mudunuri — Software Engineer focused on full-stack development and applied AI" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:180B0B,55:7F1D1D,100:EF4444&height=190&section=header&text=Naga%20Sai%20Srinivas%20Mudunuri&fontSize=34&fontColor=FEF2F2&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20%26%20Applied%20AI&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Naga Sai Srinivas Mudunuri — Software Engineer focused on full-stack development and applied AI" />
 
 # Naga Sai Srinivas Mudunuri
 
 ### Software Engineer · Full-Stack Development · Applied AI
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+practical+full-stack+products;Exploring+Generative+AI+%26+RAG;Reliable+software+for+real-world+problems" alt="Building practical full-stack products; exploring Generative AI and RAG; creating reliable software for real-world problems" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=F87171&center=true&vCenter=true&width=700&lines=Building+practical+full-stack+products;Exploring+Generative+AI+%26+RAG;Reliable+software+for+real-world+problems" alt="Building practical full-stack products; exploring Generative AI and RAG; creating reliable software for real-world problems" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Nagasai22222-181717?style=flat-square&logo=github)](https://github.com/Nagasai22222)
-![Based in Tadepalligudem, Andhra Pradesh](https://img.shields.io/badge/Based%20in-Tadepalligudem%2C%20India-0F766E?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI-0369A1?style=flat-square)
+![Based in Tadepalligudem, Andhra Pradesh](https://img.shields.io/badge/Based%20in-Tadepalligudem%2C%20India-7F1D1D?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI-B91C1C?style=flat-square)
 
 [About](#about) · [Skills](#technical-skills) · [Projects](#featured-projects) · [GitHub activity](#github-activity) · [Connect](#connect)
 
-![Profile views](https://komarev.com/ghpvc/?username=Nagasai22222&style=flat-square&color=0E7490&label=PROFILE+VIEWS)
+![Profile views](https://komarev.com/ghpvc/?username=Nagasai22222&style=flat-square&color=DC2626&label=PROFILE+VIEWS)
 
 </div>
 
@@ -35,7 +35,7 @@ I'm currently exploring Generative AI, retrieval-augmented generation (RAG), and
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 **Backend development**  
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-0F766E?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-7F1D1D?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
 **Databases & search**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-2563EB?style=flat-square)
@@ -85,16 +85,16 @@ A client-side React tool for comparing text documents, reviewing line-level chan
 ## GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/Nagasai22222"><img src="https://github-readme-stats.vercel.app/api?username=Nagasai22222&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&icon_color=22D3EE" alt="GitHub statistics for Nagasai22222" width="49%" /></a>
-  <a href="https://github.com/Nagasai22222"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nagasai22222&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" alt="Most-used public repository languages" width="49%" /></a>
+  <a href="https://github.com/Nagasai22222"><img src="https://github-readme-stats.vercel.app/api?username=Nagasai22222&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F87171&text_color=CBD5E1&icon_color=EF4444" alt="GitHub statistics for Nagasai22222" width="49%" /></a>
+  <a href="https://github.com/Nagasai22222"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nagasai22222&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F87171&text_color=CBD5E1" alt="Most-used public repository languages" width="49%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nagasai22222"><img src="https://streak-stats.demolab.com?user=Nagasai22222&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=22D3EE&currStreakLabel=CBD5E1" alt="GitHub contribution streak" width="65%" /></a>
+  <a href="https://github.com/Nagasai22222"><img src="https://streak-stats.demolab.com?user=Nagasai22222&theme=tokyonight&hide_border=true&background=0D1117&ring=EF4444&fire=F87171&currStreakLabel=CBD5E1" alt="GitHub contribution streak" width="65%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nagasai22222"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Nagasai22222&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=CBD5E1&line=22D3EE&point=38BDF8" alt="GitHub contribution activity graph" width="100%" /></a>
+  <a href="https://github.com/Nagasai22222"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Nagasai22222&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=CBD5E1&line=EF4444&point=F87171" alt="GitHub contribution activity graph" width="100%" /></a>
 </p>
 
 <p align="center">
